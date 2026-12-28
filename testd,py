@@ -1,0 +1,7 @@
+test_dict = {'Codingal': 1, 'is': 2, 'best': 2, 'for': 2}
+print(test_dict)
+
+target = int(input("Enter value to check frequency: "))
+count = list(test_dict.values()).count(target)
+
+print(f"The frequency of {target} is: {count}")
